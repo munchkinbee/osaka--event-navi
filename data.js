@@ -9,4 +9,4 @@ const VENUES=[
 {id:"asue",name:"Asueアリーナ大阪",area:"朝潮橋",cap:10000,access:2,url:"https://www.yahataya-park.jp/osaka_arena/schedule/index.html",capacityURL:"https://www.yahataya-park.jp/osaka_arena/main/outline.html"}
 ];
 const SEED=[];
-const TYPES={concert:["音楽・ライブ",120,180],classical:["クラシック",90,150],theater:["演劇・落語",90,180],sports:["スポーツ",120,240],expo:["展示会",null,null],other:["その他",null,null]};
+const TYPES={concert:["音楽・ライブ",120,180],festival:["終日音楽フェス",480,660],classical:["クラシック",90,150],theater:["演劇・落語",90,180],sports:["スポーツ",120,240],expo:["展示会",null,null],other:["その他",null,null]};
