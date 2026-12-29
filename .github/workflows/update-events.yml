@@ -1,0 +1,66 @@
+name: 大阪イベント・許可済みデータ更新と公開
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '10 21,2,6,9 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'app.js'
+      - 'index.html'
+      - 'sw.js'
+      - 'data.js'
+      - 'style.css'
+      - 'events-shared.json'
+      - 'sources.json'
+      - 'update_events.py'
+      - '.github/workflows/update-events.yml'
+concurrency:
+  group: osaka-event-pages
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: 無料のHTML解析ライブラリを準備
+        if: github.event_name != 'push'
+        run: python3 -m pip install lxml==6.1.1
+      - name: 許可済みイベント情報を収集
+        if: github.event_name != 'push'
+        run: python3 update_events.py
+      - name: 検証済みデータを保存
+        if: github.event_name != 'push'
+        run: |
+          git add events-shared.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update authorised events'
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - name: Web公開ファイルのみを用意
+        run: |
+          mkdir -p public
+          cp index.html app.js data.js style.css sw.js manifest.webmanifest icon-192.png icon-512.png events-shared.json .nojekyll public/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: GitHub Pagesに公開
+        id: deployment
+        uses: actions/deploy-pages@v4
