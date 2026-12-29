@@ -26,6 +26,9 @@ CANCEL=re.compile(r'(公演中止|開催中止|公演延期|開催延期|中止�
 
 def norm(x):
     return ' '.join(unicodedata.normalize('NFKC',str(x or '')).split())
+EXCLUDED_TITLE = re.compile('JSBC\\s*SNOW\\s*TOWN|期間限定店舗|常設店舗|通常営業|店舗営業|ショップ営業|営業時間要確認|^(?:営業|休館日|休業日|準備日|設営日|撤去日|搬入日|搬出日|会場準備|会場設営|会場撤去|設備点検|メンテナンス|リハーサル|非公開予約)(?:\\s*[（(][^）)]*[）)])?$|(?:設営|撤去|搬入|搬出|準備)のみ$', re.I)
+def excluded(title):
+    return bool(EXCLUDED_TITLE.search(norm(title)))
 def text(e):
     return norm(' '.join(e.itertext())) if hasattr(e,'itertext') else norm(e)
 def first(xs):return xs[0] if xs else None
@@ -69,6 +72,7 @@ def make(v,d,title,kind,start,end,source):
     return {'date':d,'venue':v,'title':title,'type':kind,'start':start,'end':end,'attendance':None,'source':source}
 def add(rows,v,d,title,kind,starts,ends,source):
     if not title or len(norm(title))>100:raise ValueError('title missing/too long')
+    if excluded(title):return
     for i,s in enumerate(starts or ['']):
         e=make(v,d,title,kind,s,ends[i] if len(ends)==len(starts or ['']) else '',source)
         if e: rows.append(e)
@@ -81,7 +85,7 @@ def fetch(url):
     # Same official origin only. Public site GET requests; no login / access circumvention.
     h=urlsplit(url).hostname
     if h not in {urlsplit(x).hostname for x in VENUES.values()}:raise ValueError('not official host')
-    req=Request(url,headers={'User-Agent':'OsakaTaxiDemandNavi/5.0 (authorised public event schedule)', 'Accept':'text/html,application/json;q=0.9,*/*;q=0.5'})
+    req=Request(url,headers={'User-Agent':'OsakaTaxiDemandNavi/5.1 (authorised public event schedule)', 'Accept':'text/html,application/json;q=0.9,*/*;q=0.5'})
     with urlopen(req,timeout=20) as r:
         if urlsplit(r.geturl()).hostname not in {h,h.removeprefix('www.'),'www.'+h.removeprefix('www.')}:raise ValueError('redirect outside venue')
         b=r.read(2_000_001)
@@ -155,7 +159,6 @@ def dome(y,m,days,today):
             value=st[1] if len(st)>1 else ''
             a,b=ranges(value);ss=[a] if a else times(value)
             kind=genre(title,g)
-            if sky and 'SNOWTOWN' in title.upper():title+='（9階・期間限定店舗）';kind='other'
             add(records,v,d,title,kind,ss,[b] if b else [],u)
     return result(days,records,unknown,cancel,base)
 
@@ -303,8 +306,8 @@ def canonical(s):return re.sub(r'[\W_]+','',norm(s).casefold())
 def same(a,b):return canonical(a['title'])==canonical(b['title']) or ('snowtown' in canonical(a['title']) and 'snowtown' in canonical(b['title']))
 
 def merge_day(old,r,d,v,today):
-    old=[e for e in old if e['date']==d and e['venue']==v]
-    current=r['events']; out=[]
+    old=[e for e in old if e['date']==d and e['venue']==v and not excluded(e['title'])]
+    current=[e for e in r['events'] if not excluded(e['title'])]; out=[]
     # On an unavailable source retain old entries with their original checkedAt.
     if not current:
         if r['cancelled']:return [],'unconfirmed'
