@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {"venue":"castle","name":"大阪城ホール","enabled":false,"url":"","permission":""},
+    {"venue":"festival","name":"フェスティバルホール","enabled":false,"url":"","permission":""},
+    {"venue":"dome","name":"京セラドーム大阪","enabled":false,"url":"","permission":""},
+    {"venue":"orix","name":"オリックス劇場","enabled":false,"url":"","permission":""},
+    {"venue":"cube","name":"グランキューブ大阪","enabled":false,"url":"","permission":""},
+    {"venue":"nhk","name":"NHK大阪ホール","enabled":false,"url":"","permission":""},
+    {"venue":"intex","name":"インテックス大阪","enabled":false,"url":"","permission":""},
+    {"venue":"asue","name":"Asueアリーナ大阪","enabled":false,"url":"","permission":""}
+  ]
+}
