@@ -1,51 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:55:19.625638+09:00",
+  "updatedAt": "2026-12-30T06:15:34.247278+09:00",
   "events": [
-    {
-      "date": "2026-12-28",
-      "venue": "asue",
-      "title": "(一財)大阪府バレーボール協会 J:COM CUP 第40回全国都道府県対抗中学バレーボール大会",
-      "type": "sports",
-      "start": "",
-      "end": "",
-      "attendance": null,
-      "source": "https://www.yahataya-park.jp/osaka_arena/schedule/schedule1.html?floor=1&select_month=2026-12-01",
-      "checkedAt": "2026-12-29"
-    },
-    {
-      "date": "2026-12-28",
-      "venue": "dome",
-      "title": "JSBC SNOWTOWN（9階・期間限定店舗／営業時間要確認）",
-      "type": "other",
-      "start": "",
-      "end": "",
-      "attendance": null,
-      "source": "https://www.kyoceradome-osaka.jp/schedule/?cat=all&monthId=12&yearId=2026&type=skyhall",
-      "checkedAt": "2026-12-29"
-    },
-    {
-      "date": "2026-12-28",
-      "venue": "festival",
-      "title": "EGO-WRAPPIN’ 「Midnight Dejavu」",
-      "type": "concert",
-      "start": "19:00",
-      "end": "",
-      "attendance": null,
-      "source": "https://www.festivalhall.jp/events/calendar/2026/12/",
-      "checkedAt": "2026-12-29"
-    },
-    {
-      "date": "2026-12-28",
-      "venue": "intex",
-      "title": "FM802 ROCK FESTIVAL RADIO CRAZY 2026",
-      "type": "festival",
-      "start": "11:00",
-      "end": "",
-      "attendance": null,
-      "source": "https://www.radiocrazy.fm/",
-      "checkedAt": "2026-12-29"
-    },
     {
       "date": "2026-12-29",
       "venue": "castle",
@@ -59,17 +15,6 @@
     },
     {
       "date": "2026-12-29",
-      "venue": "dome",
-      "title": "JSBC SNOWTOWN 2026-2027(9階・期間限定店舗)",
-      "type": "other",
-      "start": "12:00",
-      "end": "18:00",
-      "attendance": null,
-      "source": "https://www.kyoceradome-osaka.jp/schedule/?cat=all&monthId=12&yearId=2026&type=skyhall",
-      "checkedAt": "2026-12-29"
-    },
-    {
-      "date": "2026-12-29",
       "venue": "festival",
       "title": "大阪フィルハーモニー交響楽団 第9シンフォニーの夕べ",
       "type": "classical",
@@ -77,7 +22,7 @@
       "end": "",
       "attendance": null,
       "source": "https://www.festivalhall.jp/events/calendar/2026/12/",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
     },
     {
       "date": "2026-12-30",
@@ -88,18 +33,7 @@
       "end": "",
       "attendance": null,
       "source": "https://www.yahataya-park.jp/osaka_arena/schedule/schedule1.html?floor=1&select_month=2026-12-01",
-      "checkedAt": "2026-12-29"
-    },
-    {
-      "date": "2026-12-30",
-      "venue": "dome",
-      "title": "JSBC SNOWTOWN 2026-2027(9階・期間限定店舗)",
-      "type": "other",
-      "start": "12:00",
-      "end": "18:00",
-      "attendance": null,
-      "source": "https://www.kyoceradome-osaka.jp/schedule/?cat=all&monthId=12&yearId=2026&type=skyhall",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
     },
     {
       "date": "2026-12-30",
@@ -110,121 +44,172 @@
       "end": "",
       "attendance": null,
       "source": "https://www.festivalhall.jp/events/calendar/2026/12/",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "castle",
+      "title": "aiko",
+      "type": "concert",
+      "start": "22:00",
+      "end": "",
+      "attendance": null,
+      "source": "https://www.osaka-johall.com/event/?ym=202612",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "dome",
+      "title": "なにわ男子 DOME LIVE 2026-2027「ND5+」~あけおめぇ 初夢ぇ Stay with MEE~",
+      "type": "concert",
+      "start": "22:00",
+      "end": "",
+      "attendance": null,
+      "source": "https://www.kyoceradome-osaka.jp/schedule/?cat=all&monthId=12&yearId=2026",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "festival",
+      "title": "ウルフルズ ライブ2026 大晦日にBANZAIやったっていいじゃないか!",
+      "type": "concert",
+      "start": "17:00",
+      "end": "",
+      "attendance": null,
+      "source": "https://www.festivalhall.jp/events/calendar/2026/12/",
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "orix",
+      "title": "SOPHIA SOPHIA YEAR END LIVE 2026",
+      "type": "concert",
+      "start": "16:00",
+      "end": "",
+      "attendance": null,
+      "source": "https://www.orixtheater.jp/event/?monthId=12&yearId=2026",
+      "checkedAt": "2026-12-30"
     }
   ],
   "checks": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "venue": "castle",
       "status": "unconfirmed",
       "source": "https://www.osaka-johall.com/event/?ym=202612",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
     },
     {
       "date": "2026-12-30",
       "venue": "castle",
       "status": "not_listed",
       "source": "https://www.osaka-johall.com/event/?ym=202612",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "venue": "dome",
       "status": "unconfirmed",
       "source": "https://www.kyoceradome-osaka.jp/schedule/?cat=all&monthId=12&yearId=2026",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
     },
     {
-      "date": "2026-12-28",
-      "venue": "orix",
-      "status": "unconfirmed",
-      "source": "https://www.orixtheater.jp/event/?monthId=12&yearId=2026",
-      "checkedAt": "2026-12-29"
+      "date": "2026-12-30",
+      "venue": "dome",
+      "status": "not_listed",
+      "source": "https://www.kyoceradome-osaka.jp/schedule/?cat=all&monthId=12&yearId=2026",
+      "checkedAt": "2026-12-30"
     },
     {
       "date": "2026-12-29",
       "venue": "orix",
-      "status": "not_listed",
+      "status": "unconfirmed",
       "source": "https://www.orixtheater.jp/event/?monthId=12&yearId=2026",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
     },
     {
       "date": "2026-12-30",
       "venue": "orix",
       "status": "not_listed",
       "source": "https://www.orixtheater.jp/event/?monthId=12&yearId=2026",
-      "checkedAt": "2026-12-29"
-    },
-    {
-      "date": "2026-12-28",
-      "venue": "cube",
-      "status": "unconfirmed",
-      "source": "https://www.gco.co.jp/event/?date=202612",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
     },
     {
       "date": "2026-12-29",
       "venue": "cube",
-      "status": "not_listed",
+      "status": "unconfirmed",
       "source": "https://www.gco.co.jp/event/?date=202612",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
     },
     {
       "date": "2026-12-30",
       "venue": "cube",
       "status": "not_listed",
       "source": "https://www.gco.co.jp/event/?date=202612",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
     },
     {
-      "date": "2026-12-28",
-      "venue": "nhk",
-      "status": "unconfirmed",
-      "source": "https://www.nhk-osakahall.jp/event/",
-      "checkedAt": "2026-12-29"
+      "date": "2026-12-31",
+      "venue": "cube",
+      "status": "not_listed",
+      "source": "https://www.gco.co.jp/event/?date=202612",
+      "checkedAt": "2026-12-30"
     },
     {
       "date": "2026-12-29",
       "venue": "nhk",
-      "status": "not_listed",
+      "status": "unconfirmed",
       "source": "https://www.nhk-osakahall.jp/event/",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
     },
     {
       "date": "2026-12-30",
       "venue": "nhk",
       "status": "not_listed",
       "source": "https://www.nhk-osakahall.jp/event/",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
     },
     {
-      "date": "2026-12-28",
-      "venue": "intex",
-      "status": "unconfirmed",
-      "source": "https://www.intex-osaka.com/jp/event/",
-      "checkedAt": "2026-12-29"
+      "date": "2026-12-31",
+      "venue": "nhk",
+      "status": "not_listed",
+      "source": "https://www.nhk-osakahall.jp/event/",
+      "checkedAt": "2026-12-30"
     },
     {
       "date": "2026-12-29",
       "venue": "intex",
       "status": "unconfirmed",
       "source": "https://www.intex-osaka.com/jp/event/",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
     },
     {
       "date": "2026-12-30",
       "venue": "intex",
       "status": "unconfirmed",
       "source": "https://www.intex-osaka.com/jp/event/",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "intex",
+      "status": "unconfirmed",
+      "source": "https://www.intex-osaka.com/jp/event/",
+      "checkedAt": "2026-12-30"
     },
     {
       "date": "2026-12-29",
       "venue": "asue",
       "status": "unconfirmed",
       "source": "https://www.yahataya-park.jp/osaka_arena/schedule/schedule1.html?floor=1&select_month=2026-12-01",
-      "checkedAt": "2026-12-29"
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "date": "2026-12-31",
+      "venue": "asue",
+      "status": "unconfirmed",
+      "source": "https://www.yahataya-park.jp/osaka_arena/schedule/schedule1.html?floor=1&select_month=2026-12-01",
+      "checkedAt": "2026-12-30"
     }
   ]
 }
