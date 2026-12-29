@@ -1,12 +1,60 @@
 {
   "sources": [
-    {"venue":"castle","name":"大阪城ホール","enabled":false,"url":"","permission":""},
-    {"venue":"festival","name":"フェスティバルホール","enabled":false,"url":"","permission":""},
-    {"venue":"dome","name":"京セラドーム大阪","enabled":false,"url":"","permission":""},
-    {"venue":"orix","name":"オリックス劇場","enabled":false,"url":"","permission":""},
-    {"venue":"cube","name":"グランキューブ大阪","enabled":false,"url":"","permission":""},
-    {"venue":"nhk","name":"NHK大阪ホール","enabled":false,"url":"","permission":""},
-    {"venue":"intex","name":"インテックス大阪","enabled":false,"url":"","permission":""},
-    {"venue":"asue","name":"Asueアリーナ大阪","enabled":false,"url":"","permission":""}
+    {
+      "venue": "castle",
+      "name": "大阪城ホール",
+      "enabled": true,
+      "url": "https://www.osaka-johall.com/event/",
+      "permission": "利用者が2026年12月29日に8施設へ電話確認。公式サイト掲載イベントの自動取得を了承されたとの申告。"
+    },
+    {
+      "venue": "festival",
+      "name": "フェスティバルホール",
+      "enabled": true,
+      "url": "https://www.festivalhall.jp/events/calendar/",
+      "permission": "利用者が2026年12月29日に8施設へ電話確認。公式サイト掲載イベントの自動取得を了承されたとの申告。"
+    },
+    {
+      "venue": "dome",
+      "name": "京セラドーム大阪",
+      "enabled": true,
+      "url": "https://www.kyoceradome-osaka.jp/schedule/",
+      "permission": "利用者が2026年12月29日に8施設へ電話確認。公式サイト掲載イベントの自動取得を了承されたとの申告。"
+    },
+    {
+      "venue": "orix",
+      "name": "オリックス劇場",
+      "enabled": true,
+      "url": "https://www.orixtheater.jp/event/",
+      "permission": "利用者が2026年12月29日に8施設へ電話確認。公式サイト掲載イベントの自動取得を了承されたとの申告。"
+    },
+    {
+      "venue": "cube",
+      "name": "グランキューブ大阪",
+      "enabled": true,
+      "url": "https://www.gco.co.jp/event/",
+      "permission": "利用者が2026年12月29日に8施設へ電話確認。公式サイト掲載イベントの自動取得を了承されたとの申告。"
+    },
+    {
+      "venue": "nhk",
+      "name": "NHK大阪ホール",
+      "enabled": true,
+      "url": "https://www.nhk-osakahall.jp/event/",
+      "permission": "利用者が2026年12月29日に8施設へ電話確認。公式サイト掲載イベントの自動取得を了承されたとの申告。"
+    },
+    {
+      "venue": "intex",
+      "name": "インテックス大阪",
+      "enabled": true,
+      "url": "https://www.intex-osaka.com/jp/event/",
+      "permission": "利用者が2026年12月29日に8施設へ電話確認。公式サイト掲載イベントの自動取得を了承されたとの申告。"
+    },
+    {
+      "venue": "asue",
+      "name": "Asueアリーナ大阪",
+      "enabled": true,
+      "url": "https://www.yahataya-park.jp/osaka_arena/schedule/schedule1.html",
+      "permission": "利用者が2026年12月29日に8施設へ電話確認。公式サイト掲載イベントの自動取得を了承されたとの申告。"
+    }
   ]
 }
