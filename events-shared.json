@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:53:37.984951+09:00",
+  "updatedAt": "2026-12-29T14:12:34.392694+09:00",
   "events": [
     {
       "date": "2026-12-28",
@@ -130,6 +130,13 @@
     },
     {
       "date": "2026-12-28",
+      "venue": "dome",
+      "status": "unconfirmed",
+      "source": "https://www.kyoceradome-osaka.jp/schedule/?cat=all&monthId=12&yearId=2026",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "date": "2026-12-28",
       "venue": "orix",
       "status": "unconfirmed",
       "source": "https://www.orixtheater.jp/event/?monthId=12&yearId=2026",
@@ -201,14 +208,14 @@
     {
       "date": "2026-12-29",
       "venue": "intex",
-      "status": "not_listed",
+      "status": "unconfirmed",
       "source": "https://www.intex-osaka.com/jp/event/",
       "checkedAt": "2026-12-29"
     },
     {
       "date": "2026-12-30",
       "venue": "intex",
-      "status": "not_listed",
+      "status": "unconfirmed",
       "source": "https://www.intex-osaka.com/jp/event/",
       "checkedAt": "2026-12-29"
     },
@@ -217,13 +224,6 @@
       "venue": "asue",
       "status": "unconfirmed",
       "source": "https://www.yahataya-park.jp/osaka_arena/schedule/schedule1.html?floor=1&select_month=2026-12-01",
-      "checkedAt": "2026-12-29"
-    },
-    {
-      "date": "2026-12-28",
-      "venue": "dome",
-      "status": "unconfirmed",
-      "source": "https://www.kyoceradome-osaka.jp/schedule/?cat=all&monthId=12&yearId=2026&type=skyhall",
       "checkedAt": "2026-12-29"
     }
   ]
