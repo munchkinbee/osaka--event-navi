@@ -1,51 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T18:53:12.026150+09:00",
+  "updatedAt": "2027-01-02T06:39:48.992687+09:00",
   "events": [
-    {
-      "date": "2026-12-31",
-      "venue": "castle",
-      "title": "aiko",
-      "type": "concert",
-      "start": "22:00",
-      "end": "",
-      "attendance": null,
-      "source": "https://www.osaka-johall.com/event/?ym=202612",
-      "checkedAt": "2026-12-31"
-    },
-    {
-      "date": "2026-12-31",
-      "venue": "dome",
-      "title": "なにわ男子 DOME LIVE 2026-2027「ND5+」~あけおめぇ 初夢ぇ Stay with MEE~",
-      "type": "concert",
-      "start": "22:00",
-      "end": "",
-      "attendance": null,
-      "source": "https://www.kyoceradome-osaka.jp/schedule/?cat=all&monthId=12&yearId=2026",
-      "checkedAt": "2027-01-01"
-    },
-    {
-      "date": "2026-12-31",
-      "venue": "festival",
-      "title": "ウルフルズ ライブ2026 大晦日にBANZAIやったっていいじゃないか!",
-      "type": "concert",
-      "start": "17:00",
-      "end": "",
-      "attendance": null,
-      "source": "https://www.festivalhall.jp/events/calendar/2026/12/",
-      "checkedAt": "2026-12-31"
-    },
-    {
-      "date": "2026-12-31",
-      "venue": "orix",
-      "title": "SOPHIA SOPHIA YEAR END LIVE 2026",
-      "type": "concert",
-      "start": "16:00",
-      "end": "",
-      "attendance": null,
-      "source": "https://www.orixtheater.jp/event/?monthId=12&yearId=2026",
-      "checkedAt": "2027-01-01"
-    },
     {
       "date": "2027-01-01",
       "venue": "dome",
@@ -55,7 +11,7 @@
       "end": "",
       "attendance": null,
       "source": "https://www.kyoceradome-osaka.jp/schedule/?cat=all&monthId=1&yearId=2027",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
       "date": "2027-01-01",
@@ -66,7 +22,7 @@
       "end": "",
       "attendance": null,
       "source": "https://www.festivalhall.jp/events/calendar/2027/01/",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
       "date": "2027-01-02",
@@ -77,142 +33,160 @@
       "end": "",
       "attendance": null,
       "source": "https://www.festivalhall.jp/events/calendar/2027/01/",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "date": "2027-01-03",
+      "venue": "festival",
+      "title": "ハリウッド・フェスティバル・オーケストラ ニューイヤーコンサート!",
+      "type": "classical",
+      "start": "15:30",
+      "end": "",
+      "attendance": null,
+      "source": "https://www.festivalhall.jp/events/calendar/2027/01/",
+      "checkedAt": "2027-01-02"
     }
   ],
   "checks": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "venue": "castle",
       "status": "unconfirmed",
       "source": "https://www.osaka-johall.com/event/",
-      "checkedAt": "2027-01-01"
-    },
-    {
-      "date": "2027-01-01",
-      "venue": "castle",
-      "status": "not_listed",
-      "source": "https://www.osaka-johall.com/event/?ym=202701",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
       "date": "2027-01-02",
       "venue": "castle",
-      "status": "not_listed",
-      "source": "https://www.osaka-johall.com/event/?ym=202701",
-      "checkedAt": "2027-01-01"
+      "status": "unconfirmed",
+      "source": "https://www.osaka-johall.com/event/",
+      "checkedAt": "2027-01-02"
     },
     {
-      "date": "2026-12-31",
-      "venue": "festival",
+      "date": "2027-01-03",
+      "venue": "castle",
       "status": "unconfirmed",
-      "source": "https://www.festivalhall.jp/events/calendar/",
-      "checkedAt": "2027-01-01"
+      "source": "https://www.osaka-johall.com/event/",
+      "checkedAt": "2027-01-02"
     },
     {
       "date": "2027-01-02",
       "venue": "dome",
       "status": "not_listed",
       "source": "https://www.kyoceradome-osaka.jp/schedule/?cat=all&monthId=1&yearId=2027",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "date": "2027-01-03",
+      "venue": "dome",
+      "status": "not_listed",
+      "source": "https://www.kyoceradome-osaka.jp/schedule/?cat=all&monthId=1&yearId=2027",
+      "checkedAt": "2027-01-02"
     },
     {
       "date": "2027-01-01",
       "venue": "orix",
-      "status": "not_listed",
+      "status": "unconfirmed",
       "source": "https://www.orixtheater.jp/event/?monthId=1&yearId=2027",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
       "date": "2027-01-02",
       "venue": "orix",
       "status": "not_listed",
       "source": "https://www.orixtheater.jp/event/?monthId=1&yearId=2027",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
-      "date": "2026-12-31",
-      "venue": "cube",
-      "status": "unconfirmed",
-      "source": "https://www.gco.co.jp/event/?date=202612",
-      "checkedAt": "2027-01-01"
+      "date": "2027-01-03",
+      "venue": "orix",
+      "status": "not_listed",
+      "source": "https://www.orixtheater.jp/event/?monthId=1&yearId=2027",
+      "checkedAt": "2027-01-02"
     },
     {
       "date": "2027-01-01",
+      "venue": "cube",
+      "status": "unconfirmed",
+      "source": "https://www.gco.co.jp/event/?date=202701",
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "date": "2027-01-02",
       "venue": "cube",
       "status": "not_listed",
       "source": "https://www.gco.co.jp/event/?date=202701",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "venue": "cube",
       "status": "not_listed",
       "source": "https://www.gco.co.jp/event/?date=202701",
-      "checkedAt": "2027-01-01"
-    },
-    {
-      "date": "2026-12-31",
-      "venue": "nhk",
-      "status": "unconfirmed",
-      "source": "https://www.nhk-osakahall.jp/event/",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
       "date": "2027-01-01",
       "venue": "nhk",
-      "status": "not_listed",
+      "status": "unconfirmed",
       "source": "https://www.nhk-osakahall.jp/event/",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
       "date": "2027-01-02",
       "venue": "nhk",
       "status": "not_listed",
       "source": "https://www.nhk-osakahall.jp/event/",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
-      "date": "2026-12-31",
-      "venue": "intex",
-      "status": "unconfirmed",
-      "source": "https://www.intex-osaka.com/jp/event/",
-      "checkedAt": "2027-01-01"
+      "date": "2027-01-03",
+      "venue": "nhk",
+      "status": "not_listed",
+      "source": "https://www.nhk-osakahall.jp/event/",
+      "checkedAt": "2027-01-02"
     },
     {
       "date": "2027-01-01",
       "venue": "intex",
       "status": "unconfirmed",
       "source": "https://www.intex-osaka.com/jp/event/",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
       "date": "2027-01-02",
       "venue": "intex",
       "status": "unconfirmed",
       "source": "https://www.intex-osaka.com/jp/event/",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
-      "date": "2026-12-31",
-      "venue": "asue",
+      "date": "2027-01-03",
+      "venue": "intex",
       "status": "unconfirmed",
-      "source": "https://www.yahataya-park.jp/osaka_arena/schedule/schedule1.html?floor=1&select_month=2026-12-01",
-      "checkedAt": "2027-01-01"
+      "source": "https://www.intex-osaka.com/jp/event/",
+      "checkedAt": "2027-01-02"
     },
     {
       "date": "2027-01-01",
       "venue": "asue",
       "status": "unconfirmed",
       "source": "https://www.yahataya-park.jp/osaka_arena/schedule/schedule1.html",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
     },
     {
       "date": "2027-01-02",
       "venue": "asue",
       "status": "unconfirmed",
       "source": "https://www.yahataya-park.jp/osaka_arena/schedule/schedule1.html",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "date": "2027-01-03",
+      "venue": "asue",
+      "status": "unconfirmed",
+      "source": "https://www.yahataya-park.jp/osaka_arena/schedule/schedule1.html",
+      "checkedAt": "2027-01-02"
     }
   ]
 }
